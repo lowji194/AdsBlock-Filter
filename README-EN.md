@@ -1,4 +1,4 @@
-[![🇻🇳 Tiếng Việt](https://img.shields.io/badge/Language-Ti%E1%BA%BFng%20Vi%E1%BB%87t-red?style=for-the-badge)](README.md)
+[![🇻🇳 Tiếng Việt](https://img.shields.io/badge/Language-Ti%E1%BA%BFng%20Vi%E1%BB%87t-red?style=for-the-badge)](README-VI.md)
 
 <div align="center">
 
