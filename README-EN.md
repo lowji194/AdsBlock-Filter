@@ -37,6 +37,10 @@ The goal is to balance ad blocking, privacy protection, compatibility and perfor
 - **Automatic updates:** lists are refreshed every seven days; the client must update its subscription to receive changes.
 - **Free access:** publicly available subscription URLs without accounts or API keys.
 
+## Quick start
+
+Choose **one** edition below, copy its subscription URL into a compatible blocker, enable it, and refresh the filter lists. Keep the blocker’s essential built-in filters enabled. If a site breaks, temporarily disable the added list to isolate the cause.
+
 ## 📅 Filter information
 
 | Property | Information |
@@ -146,6 +150,10 @@ Menu names may differ by operating system, language and version. Do not mark the
 - Manifest V3 blockers have Declarative Net Request (DNR) limits and may omit or combine rules.
 - Not intended for direct DNS, Private DNS or hosts-based filtering.
 - Version, last modification and expiration metadata are available in the TXT headers. See the [update history](https://github.com/lowji194/AdsBlock-Filter/commits/main/) for changes.
+
+## Reporting filter problems
+
+Include the affected public URL, content blocker and browser versions, enabled edition, expected behavior and steps to reproduce. For false positives, confirm whether disabling Lowji Shield alone resolves the issue. Never include private URLs, account data or session information.
 
 ## ❓ Frequently asked questions
 
